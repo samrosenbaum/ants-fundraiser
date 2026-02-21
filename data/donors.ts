@@ -29,6 +29,18 @@ export const DONATION_GOAL = 2450
 export const DONORS: Donor[] = [
   // Example entries - replace with real donors:
   {
+    name: "Titi Lee",
+    amount: 80,
+    message: "🐇🌳",
+    date: "2026-02-20"
+  },
+  {
+    name: "Uncle Steph",
+    amount: 50,
+    message: "Good Luck Young Man",
+    date: "2026-02-20"
+  },
+  {
     name: "The Rosenbaum Family",
     amount: 100,
     message: "Break a leg, Anthony!",
@@ -77,7 +89,7 @@ export const DONORS: Donor[] = [
 ]
 
 // Manually set to reflect actual amount raised
-export const CURRENT_TOTAL = 700
+export const CURRENT_TOTAL = 830
 
 // ==============================================
 // CONFIGURATION
